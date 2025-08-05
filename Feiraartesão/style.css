@@ -1,0 +1,64 @@
+ body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      padding: 30px;
+    }
+
+    h2 {
+      color: #333;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 10px;
+    }
+
+    input, select, button {
+      margin-top: 5px;
+      padding: 8px;
+      width: 100%;
+      max-width: 300px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      background-color: #f31414;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #680d0d;
+    }
+
+    #resultado, #mensagemFinal {
+      margin-top: 20px;
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+
+    #confirmacaoArea {
+      margin-top: 20px;
+      background-color: #e9ecef;
+      padding: 15px;
+      border-radius: 10px;
+      max-width: 300px;
+    }
+
+    #confirmacaoArea button {
+      width: 48%;
+      margin: 5px 1%;
+      background-color: #dcf11b;
+    }
+
+    #confirmacaoArea button:last-child {
+      background-color: #dc3545;
+    }
+
+    #confirmacaoArea button:hover {
+      opacity: 0.9;
+    }

@@ -1,0 +1,50 @@
+ body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      padding: 30px;
+    }
+
+    h2 {
+      color: #333;
+    }
+
+    label, select, button {
+      display: block;
+      margin-top: 15px;
+      font-size: 16px;
+    }
+
+    input[type="checkbox"] {
+      margin-right: 8px;
+    }
+
+    #acompanhamentos {
+      display: none;
+      margin-top: 10px;
+      padding: 10px;
+      background-color: #eef;
+      border-radius: 8px;
+      max-width: 300px;
+    }
+
+    #resumoPedido {
+      margin-top: 20px;
+      font-weight: bold;
+    }
+
+    button {
+      padding: 10px;
+      background-color: #000000;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #929992;
+    }
+
+    .acomp {
+      margin: 5px 0;
+    }
